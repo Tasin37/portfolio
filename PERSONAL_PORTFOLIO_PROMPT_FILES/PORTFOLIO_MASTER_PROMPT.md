@@ -27,8 +27,8 @@ Do not replace working project configuration without a clear reason.
 Use the following verified information as the starting point. Keep all content editable from centralized data files.
 
 ### Name and professional positioning
-- Preferred display name: **Tasin Islam**
-- Full name: **Muhammad Tasin Islam**
+- Preferred display name: **MD. Tasin Islam**
+- Full name: **MD. Tasin Islam**
 - Suggested headline: **Software Engineer | Full-Stack Developer | AI/ML Researcher**
 - Alternative concise headline: **Full-Stack Developer & AI/ML Researcher**
 - The site should communicate a combination of software development, practical project building, computer science education, and research interests.

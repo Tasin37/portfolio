@@ -1,4 +1,4 @@
-import { Code2, Database, Layers, Wrench } from "lucide-react";
+import { Brain, Code2, Database, Layers, Wrench } from "lucide-react";
 import { skillGroups } from "@/data/skills";
 import { Container } from "@/components/ui/container";
 import { SectionHeader } from "@/components/ui/section-header";
@@ -9,6 +9,7 @@ const GROUP_ICONS = {
   frontend: Layers,
   "backend-data": Database,
   foundations: Code2,
+  "ai-ml-research": Brain,
   tools: Wrench,
 };
 

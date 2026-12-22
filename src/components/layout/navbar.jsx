@@ -34,33 +34,43 @@ export function Navbar() {
 
     if (sectionElements.length === 0) return;
 
-    const onScroll = () => {
-      if (window.scrollY < 140) {
-        setActiveId("");
+    let frameId = null;
+    const updateActiveSection = () => {
+      if (frameId !== null) {
+        cancelAnimationFrame(frameId);
       }
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-
-    const observer = new IntersectionObserver(
-      (entries) => {
+      frameId = requestAnimationFrame(() => {
+        frameId = null;
         if (window.scrollY < 140) {
           setActiveId("");
           return;
         }
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible[0]?.target?.id) {
-          setActiveId(visible[0].target.id);
-        }
-      },
-      { rootMargin: "-25% 0px -55% 0px", threshold: [0.1, 0.35] }
-    );
 
-    sectionElements.forEach((el) => observer.observe(el));
+        const activationPoint = 96;
+        let currentSectionId = "";
+        for (const section of sectionElements) {
+          const bounds = section.getBoundingClientRect();
+          if (bounds.top <= activationPoint && bounds.bottom > activationPoint) {
+            currentSectionId = section.id;
+            break;
+          }
+        }
+        setActiveId(currentSectionId);
+      });
+    };
+
+    updateActiveSection();
+    window.addEventListener("scroll", updateActiveSection, { passive: true });
+    window.addEventListener("resize", updateActiveSection);
+    window.addEventListener("hashchange", updateActiveSection);
+
     return () => {
-      observer.disconnect();
-      window.removeEventListener("scroll", onScroll);
+      if (frameId !== null) {
+        cancelAnimationFrame(frameId);
+      }
+      window.removeEventListener("scroll", updateActiveSection);
+      window.removeEventListener("resize", updateActiveSection);
+      window.removeEventListener("hashchange", updateActiveSection);
     };
   }, [isHome]);
 

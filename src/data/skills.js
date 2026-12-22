@@ -12,7 +12,7 @@ export const skillGroups = [
       { name: "Tailwind CSS", note: null },
       { name: "JavaScript", note: null },
       { name: "React.js", note: null },
-      { name: "Next.js", note: "Currently learning" },
+      { name: "Next.js", note: "Currently mastering" },
     ],
   },
   {
@@ -22,6 +22,7 @@ export const skillGroups = [
     items: [
       { name: "Node.js", note: null },
       { name: "MongoDB", note: null },
+      { name: "PostgreSQL", note: null },
     ],
   },
   {
@@ -32,6 +33,26 @@ export const skillGroups = [
       { name: "C", note: null },
       { name: "C++", note: null },
       { name: "Python", note: null },
+      { name: "JavaScript", note: null },
+    ],
+  },
+  {
+    id: "ai-ml-research",
+    title: "AI/ML & Research",
+    description: "Machine learning methods and model architectures used in applied research projects.",
+    items: [
+      { name: "Machine Learning", note: null },
+      { name: "Deep Learning", note: null },
+      { name: "Computer Vision", note: null },
+      { name: "NLP & RAG", note: null },
+      { name: "TF-IDF", note: null },
+      { name: "Multinomial Naive Bayes", note: null },
+      { name: "CNN", note: null },
+      { name: "ResNet", note: null },
+      { name: "VGG", note: null },
+      { name: "GoogLeNet", note: null },
+      { name: "DenseNet", note: null },
+      { name: "ViT-B/16", note: null },
     ],
   },
   {
@@ -41,6 +62,8 @@ export const skillGroups = [
     items: [
       { name: "Git", note: null },
       { name: "GitHub", note: null },
+      { name: "Vercel", note: null },
+      { name: "Streamlit", note: null },
     ],
   },
 ];

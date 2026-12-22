@@ -3,27 +3,25 @@
  * Edit values here without touching UI components.
  */
 export const profile = {
-  displayName: "Tasin Islam",
-  fullName: "Muhammad Tasin Islam",
-  wordmark: "TI",
+  displayName: "MD. Tasin Islam",
+  fullName: "MD. Tasin Islam",
+  wordmark: "MTI",
   headline: "Software Engineer | Full-Stack Developer | AI/ML Researcher",
   shortHeadline: "Full-Stack Developer & AI/ML Researcher",
   heroIntro:
-    "Final-year Computer Science & Engineering student at IIUC building full-stack web applications and exploring machine learning and computer vision research.",
+    "Finished Bachelors in Computer Science & Engineering student from IIUC, Building full-stack web applications and exploring Machine Learning and Computer Vision research.",
   // Leave empty until the owner confirms exact wording (e.g. "Open to software engineering & research collaborations").
   availabilityNote: "",
-  locationLabel: "Chittagong, Bangladesh",
+  locationLabel: "Feni, Bangladesh",
   portrait: {
-    // Replace with "/images/profile/portrait.jpg" (or .webp) once the photo is added to /public/images/profile/.
-    src: "",
-    alt: "Portrait of Tasin Islam",
-    placeholderNote: "Add portrait image at public/images/profile/portrait.jpg",
+    src: "/images/profile/portrait.jpg",
+    alt: "Portrait of MD. Tasin Islam",
+    placeholderNote: "",
   },
   cv: {
-    // Place your CV PDF at public/cv.pdf and set `available: true` once added.
-    path: "/cv.pdf",
-    fileName: "Tasin_Islam_CV.pdf",
-    available: false,
+    path: "/CV.pdf",
+    fileName: "MD_Tasin_Islam_CV.pdf",
+    available: true,
   },
   about: {
     title: "Building practical software, studying systems, and researching applied AI.",
@@ -48,9 +46,9 @@ export const profile = {
     ],
   },
   seo: {
-    siteTitle: "Tasin Islam — Software Engineer & AI/ML Researcher",
+    siteTitle: "MD. Tasin Islam — Software Engineer & AI/ML Researcher",
     description:
-      "Personal portfolio of Muhammad Tasin Islam (Tasin Islam): full-stack software projects, AI/ML research publications, education, and contact.",
+      "Personal portfolio of MD. Tasin Islam: full-stack software projects, AI/ML research publications, education, and contact.",
     // Set NEXT_PUBLIC_SITE_URL in .env.local or Vercel when a domain is ready.
     siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "",
   },

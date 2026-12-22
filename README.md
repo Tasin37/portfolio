@@ -1,4 +1,4 @@
-# Tasin Islam — Personal Developer Portfolio
+# MD. Tasin Islam — Personal Developer Portfolio
 
 A modern, editorial developer portfolio built with Next.js (App Router, JavaScript only), Tailwind CSS v4, Motion, and `next-themes`. Designed to showcase full-stack software engineering projects, AI/ML research publications, education, and contact options from centralized, easy-to-edit data files.
 
@@ -41,7 +41,7 @@ portfolio/
 │   ├── images/
 │   │   ├── profile/          # Place portrait photo here
 │   │   └── projects/         # Place project screenshots here
-│   └── cv.pdf                # Place final CV PDF here
+│   └── CV.pdf                # Final CV PDF
 ├── src/
 │   ├── app/
 │   │   ├── api/contact/route.js
@@ -82,10 +82,10 @@ All personal data lives in `src/data/` so you rarely need to edit React componen
 ### 1. Profile, About, Portrait, and CV (`src/data/profile.js`)
 - Update `displayName`, `fullName`, `headline`, `heroIntro`, and `about.paragraphs`.
 - **Portrait:** Save your portrait photo to `public/images/profile/portrait.jpg` (or `.webp`), then set `portrait.src: "/images/profile/portrait.jpg"`.
-- **CV PDF:** Place your resume PDF at `public/cv.pdf` and set `cv.available: true`. Until then, the **Download CV** button displays a clear setup reminder instead of returning a 404.
+- **CV PDF:** The supplied resume is at `public/CV.pdf`; set `cv.available: true` in `src/data/profile.js` to enable download and viewing.
 
 ### 2. Social Profiles & Email (`src/data/socials.js`)
-- Verify and add your canonical `github.url`, `linkedin.url`, and public `email` (or configure `NEXT_PUBLIC_GITHUB_URL`, `NEXT_PUBLIC_LINKEDIN_URL`, `NEXT_PUBLIC_CONTACT_EMAIL` in `.env.local`).
+- GitHub and LinkedIn links are configured in `src/data/socials.js`; configure a public email with `NEXT_PUBLIC_CONTACT_EMAIL` when ready.
 - Unconfigured links appear as non-clickable handle chips instead of broken `#` links.
 
 ### 3. Skills (`src/data/skills.js`)

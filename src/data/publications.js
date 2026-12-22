@@ -17,7 +17,7 @@ export const publications = [
     authors: [
       "Sazidul Islam Hira",
       "Samiur Rahman Wasi",
-      "Md. Tasin Islam",
+      "MD. Tasin Islam",
       "Md. Saiful Chowdhury",
       "Abdullahil Kafi",
     ],

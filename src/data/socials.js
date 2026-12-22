@@ -8,13 +8,13 @@ export const socials = {
   github: {
     label: "GitHub",
     handle: "tasin37",
-    // Set NEXT_PUBLIC_GITHUB_URL or paste the verified URL (e.g. "https://github.com/tasin37") once confirmed.
-    url: process.env.NEXT_PUBLIC_GITHUB_URL || "",
+    url: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/tasin37",
   },
   linkedin: {
     label: "LinkedIn",
-    handle: "md.-tasin-islam",
-    // Set NEXT_PUBLIC_LINKEDIN_URL or paste the verified URL (e.g. "https://www.linkedin.com/in/md.-tasin-islam") once confirmed.
-    url: process.env.NEXT_PUBLIC_LINKEDIN_URL || "",
+    handle: "md-tasin-islam",
+    url:
+      process.env.NEXT_PUBLIC_LINKEDIN_URL ||
+      "https://www.linkedin.com/in/md-tasin-islam/",
   },
 };

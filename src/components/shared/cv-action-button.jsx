@@ -107,7 +107,7 @@ export function CvActionButton({
               <li>
                 Add your final PDF at{" "}
                 <code className="rounded bg-[var(--bg-subtle)] px-1.5 py-0.5 font-mono text-xs text-[var(--text-primary)]">
-                  public/cv.pdf
+                  public/CV.pdf
                 </code>
                 .
               </li>

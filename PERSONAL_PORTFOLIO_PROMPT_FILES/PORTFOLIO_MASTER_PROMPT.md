@@ -74,7 +74,7 @@ Do not assign proficiency percentages or skill-bar scores unless the owner provi
 
 ### Profiles
 - GitHub username/path: `tasin37`
-- LinkedIn path: `md.-tasin-islam`
+- LinkedIn path: `md-tasin-islam`
 - Treat these as profile identifiers, not complete URLs unless the correct canonical URLs are verified or configured.
 - Do not invent an email address, phone number, location details beyond what the owner chooses to publish, or other contact information.
 

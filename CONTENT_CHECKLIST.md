@@ -3,14 +3,16 @@
 This checklist lists the remaining real-world assets, verified facts, and integrations needed before deploying the portfolio publicly.
 
 ## 1. Identity & Personal Assets
-- [ ] Supply a high-resolution vertical portrait photo at `public/images/profile/portrait.jpg` and set `portrait.src` in `src/data/profile.js`.
-- [ ] Confirm final display name (`Tasin Islam` / `Muhammad Tasin Islam`), headline, and optional `availabilityNote`.
+- [x] Add the supplied portrait at `public/images/profile/portrait.jpg` and set `portrait.src` in `src/data/profile.js`.
+- [x] Set display name to `MD. Tasin Islam`.
+- [ ] Confirm headline and optional `availabilityNote`.
+- [x] Set location to Feni, Bangladesh.
 - [ ] Review and refine the About paragraphs in `src/data/profile.js`.
-- [ ] Confirm canonical GitHub (`https://github.com/tasin37`) and LinkedIn (`https://www.linkedin.com/in/md.-tasin-islam`) URLs in `src/data/socials.js` or `.env.local`.
+- [x] Configure GitHub (`https://github.com/tasin37`) and LinkedIn (`https://www.linkedin.com/in/md-tasin-islam/`) links in `src/data/socials.js`.
 - [ ] Decide whether to publish a public contact email in `src/data/socials.js`.
 
 ## 2. CV & Education
-- [ ] Export and place your final resume PDF at `public/cv.pdf` and set `cv.available: true` in `src/data/profile.js`.
+- [x] Add the supplied resume PDF at `public/CV.pdf` and set `cv.available: true` in `src/data/profile.js`.
 - [ ] Confirm whether to include GPA, thesis title, coursework, or honors in `src/data/education.js`.
 - [ ] Supply exact titles, issuing organizations, dates, and credential URLs for:
   - [ ] IEEE Xplore conference certificate #1

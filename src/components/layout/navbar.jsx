@@ -95,7 +95,7 @@ export function Navbar() {
               return (
                 <Link
                   key={item.id}
-                  href={isHome ? `#${item.id}` : item.href}
+                  href={item.href}
                   aria-current={isActive ? "location" : undefined}
                   className={cn(
                     "rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
@@ -145,7 +145,7 @@ export function Navbar() {
                 return (
                   <Link
                     key={item.id}
-                    href={isHome ? `#${item.id}` : item.href}
+                    href={item.href}
                     onClick={() => setMobileOpen(false)}
                     className={cn(
                       "rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",

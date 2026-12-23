@@ -32,6 +32,8 @@ export function formatProjectStatus(status) {
       return "In Progress";
     case "archived":
       return "Archived";
+    case "details-pending":
+      return "Details Pending";
     default:
       return "Project";
   }

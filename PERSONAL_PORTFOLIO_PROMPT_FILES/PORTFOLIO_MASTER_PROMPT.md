@@ -87,53 +87,41 @@ Use the following as a preliminary project inventory. The owner must be able to 
    - There was a backend/API integration using a local development server during development.
    - Do not describe it as deployed or production-ready without confirmation.
 
-2. **BDT Digital**
-   - Product-selling website.
-   - Confirm exact features, role, stack, repository, screenshots, and live URL.
-
-3. **Academy Pro**
+2. **Academic Pro**
    - Academic assistance platform concept connecting students with writers.
    - Students submit assignment requests; writers complete and submit work; students pay for the service.
    - Present neutrally and accurately. Do not imply academic dishonesty or claim production scale. Confirm implementation status and the owner's exact contribution.
 
-4. **Bangla RAG Application**
+3. **Bangla RAG Application**
    - A Bangla-language retrieval-augmented generation application.
    - Confirm data sources, model, architecture, features, and deployment before describing specifics.
 
-5. **Spam Email Detection**
+4. **Spam Email Detection**
    - A Streamlit-based spam email classification project.
    - Known technical details: Multinomial Naive Bayes and TF-IDF vectorization, with `max_features=3000`.
    - Confirm dataset, evaluation results, screenshots, and repository before showing metrics.
 
-6. **Vegetable Freshness Classification**
-   - A custom CNN/computer-vision project classifying vegetable type and freshness.
-   - The earlier experiment used 14 combined classes and compared model families including ResNet, VGG, GoogLeNet, and DenseNet.
-   - Previously reported experiment values were approximately 92.71% vegetable classification accuracy, 92.35% freshness accuracy, and 87.13% combined-label accuracy. **Do not publish these numbers until the owner confirms the final evaluation setup, split, and results.**
-   - Avoid implying clinical/industrial validation.
-
-7. **Driver Drowsiness Detection**
-   - Computer-vision research/project involving driver drowsiness detection.
-   - A manuscript experiment reported out-of-fold accuracy of 95.82%, with a confidence interval of [95.29, 96.34], and a comparison against ViT-B/16.
-   - **Do not publish these metrics or claim real-time performance unless the owner confirms the final paper, methodology, and wording.**
-   - Avoid unsupported safety claims.
-
-8. **Numerical Methods Visualizer**
+5. **Numerical Methods Visualizer**
    - An educational visualization project for numerical methods.
    - Confirm algorithms, implementation details, and screenshots.
 
-9. **Employee Management System**
+6. **Employee Management System**
    - A React-based employee system.
    - Confirm functionality and whether it is frontend-only or full-stack.
 
-10. **Flutter Quiz Application**
-    - A Flutter quiz application with separate admin/student experiences.
-    - Confirm final feature set and implementation status.
+7. **MessMate**
+   - Add the verified description, role, stack, status, screenshots, and links when supplied.
 
-11. **Dart Calculator**
-    - A calculator application built with Dart.
-    - Confirm platform and feature details.
+8. **Utshob**
+   - Add the verified description, role, stack, status, screenshots, and links when supplied.
 
-This is an initial inventory, not a requirement to display every item. Prioritize the strongest, most complete, and best-presented projects. Allow projects to be marked as featured, in progress, archived, or hidden.
+9. **Stego Studio**
+   - Project screenshots are available under `public/images/projects/Stego_Studio/`; confirm its description, role, stack, status, and links.
+
+10. **Django Student Management System**
+    - Add the verified description, role, stack, status, screenshots, and links when supplied.
+
+This is the current project inventory, not a requirement to display every item. Prioritize the strongest, most complete, and best-presented projects. Allow projects to be marked as featured, in progress, archived, details pending, or hidden.
 
 ---
 

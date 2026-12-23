@@ -93,8 +93,8 @@ All personal data lives in `src/data/` so you rarely need to edit React componen
 
 ### 4. Projects (`src/data/projects.js`)
 - Edit existing entries or add new objects to `projects`.
-- Use `featured: true` to highlight a project in the top two-column row, `hidden: true` to temporarily hide an item, and `status` (`"completed"`, `"in-progress"`, or `"archived"`).
-- Add screenshots under `public/images/projects/` and reference them via `screenshot.src` (e.g. `"/images/projects/travelsky.png"`).
+- Use `featured: true` to highlight a project in the top two-column row, `hidden: true` to temporarily hide an item, and `status` (`"completed"`, `"in-progress"`, `"archived"`, or `"details-pending"`).
+- Add a primary screenshot via `screenshot.src` and additional `{ src, alt }` entries in `gallery`; projects with multiple images use a slider with navigation controls and selectable thumbnails.
 - Only add `repoUrl`, `liveUrl`, or `videoUrl` once verified.
 
 ### 5. Publications, Education & Certificates

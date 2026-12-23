@@ -30,16 +30,15 @@ For every project to be featured:
 
 Potential projects already identified:
 - [ ] TravelSky
-- [ ] BDT Digital
-- [ ] Academy Pro
+- [ ] Academic Pro
 - [ ] Bangla RAG application
 - [ ] Spam email detection
-- [ ] Vegetable freshness classification
-- [ ] Driver drowsiness detection
 - [ ] Numerical methods visualizer
 - [ ] Employee management system
-- [ ] Flutter quiz application
-- [ ] Dart calculator
+- [ ] MessMate
+- [ ] Utshob
+- [ ] Stego Studio
+- [ ] Django Student Management System
 
 ## Research and publications
 - [ ] Confirm complete metadata for the two IEEE Xplore papers.

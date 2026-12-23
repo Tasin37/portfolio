@@ -24,7 +24,7 @@ For each project you want featured at launch:
 - [ ] Confirm exact role/contribution, final technology stack, and status (`completed`, `in-progress`, `archived`, or `hidden: true`).
 - [ ] Supply desktop screenshots in `public/images/projects/` and set `screenshot.src`.
 - [ ] Add verified `repoUrl`, `liveUrl`, and optional `videoUrl`.
-- [ ] Confirm approved evaluation setup and metrics (if any) for **Spam Email Detection**, **Vegetable Freshness Classification**, and **Driver Drowsiness Detection** before publishing numerical scores.
+- [ ] Confirm approved evaluation setup and metrics (if any) for **Spam Email Detection** before publishing numerical scores.
 
 ## 4. Research & Publications (`src/data/publications.js`)
 - [ ] Verify exact author order and abstract wording for **Behavioral Generative Augmentation for Network Intrusion Detection under Extreme Data Scarcity** (QPAIN 2026, DOI `10.1109/QPAIN69676.2026.11545987`).

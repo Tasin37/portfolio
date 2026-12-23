@@ -6,6 +6,7 @@ import { projects } from "@/data/projects";
 import { Container } from "@/components/ui/container";
 import { Badge } from "@/components/ui/badge";
 import { ProjectPreviewMedia } from "@/components/projects/project-preview-media";
+import { ProjectImageGallery } from "@/components/projects/project-image-gallery";
 import { formatProjectStatus, isValidExternalUrl } from "@/lib/utils";
 
 export function generateStaticParams() {
@@ -48,6 +49,10 @@ export default async function ProjectDetailPage({ params }) {
   const hasLive = isValidExternalUrl(project.liveUrl);
   const hasRepo = isValidExternalUrl(project.repoUrl);
   const hasVideo = isValidExternalUrl(project.videoUrl);
+  const projectImages = [
+    ...(project.screenshot?.src ? [project.screenshot] : []),
+    ...(project.gallery || []).filter((image) => image.src),
+  ];
 
   return (
     <main id="main-content" className="py-12 sm:py-20">
@@ -128,15 +133,23 @@ export default async function ProjectDetailPage({ params }) {
           ) : null}
         </header>
 
-        <div className="mt-10">
-          <ProjectPreviewMedia
-            screenshot={project.screenshot}
+        {projectImages.length > 1 ? (
+          <ProjectImageGallery
+            key={project.slug}
+            images={projectImages}
             title={project.title}
-            category={project.category}
-            className="aspect-[16/9] max-h-[480px] w-full"
-            sizes="(max-width: 1200px) 100vw, 1100px"
           />
-        </div>
+        ) : (
+          <div className="mt-10">
+            <ProjectPreviewMedia
+              screenshot={projectImages[0] || project.screenshot}
+              title={project.title}
+              category={project.category}
+              className="aspect-[16/9] max-h-[480px] w-full"
+              sizes="(max-width: 1200px) 100vw, 1100px"
+            />
+          </div>
+        )}
 
         <div className="mt-12 grid gap-10 lg:grid-cols-12">
           <div className="space-y-8 lg:col-span-8">
@@ -199,33 +212,37 @@ export default async function ProjectDetailPage({ params }) {
             ) : null}
           </div>
 
-          <aside className="space-y-6 lg:col-span-4">
-            <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 space-y-5">
-              <div>
-                <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--text-muted)]">
-                  Technology Stack
-                </h2>
-                <ul className="mt-3 flex flex-wrap gap-2">
-                  {project.technologies.map((tech) => (
-                    <li key={tech}>
-                      <Badge>{tech}</Badge>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+          {project.technologies.length > 0 || project.role ? (
+            <aside className="space-y-6 lg:col-span-4">
+              <div className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-6 space-y-5">
+                {project.technologies.length > 0 ? (
+                  <div>
+                    <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--text-muted)]">
+                      Technology Stack
+                    </h2>
+                    <ul className="mt-3 flex flex-wrap gap-2">
+                      {project.technologies.map((tech) => (
+                        <li key={tech}>
+                          <Badge>{tech}</Badge>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
 
-              {project.role ? (
-                <div className="border-t border-[var(--border-subtle)] pt-5">
-                  <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--text-muted)]">
-                    Role & Notes
-                  </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                    {project.role}
-                  </p>
-                </div>
-              ) : null}
-            </div>
-          </aside>
+                {project.role ? (
+                  <div className="border-t border-[var(--border-subtle)] pt-5">
+                    <h2 className="font-mono text-xs uppercase tracking-widest text-[var(--text-muted)]">
+                      Role & Notes
+                    </h2>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+                      {project.role}
+                    </p>
+                  </div>
+                ) : null}
+              </div>
+            </aside>
+          ) : null}
         </div>
 
         {related.length > 0 ? (

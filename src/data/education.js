@@ -7,7 +7,7 @@ export const education = [
     id: "iiuc-bsc-cse",
     degree: "Bachelor of Science in Computer Science and Engineering (BSc in CSE)",
     institution: "International Islamic University Chittagong (IIUC)",
-    period: "Graduating 2026",
+    period: "Graduated in 2026",
     status: "Current Degree",
     highlights: [
       "Core focus across software engineering, algorithms, data structures, and computer systems.",
